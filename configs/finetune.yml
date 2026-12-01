@@ -1,0 +1,31 @@
+# Fine-tuning settings of scripts/finetune.py.
+#
+#   python -m scripts.finetune --train my_annotations/ --output models/my-model
+#   python -m scripts.finetune --config configs/my_settings.yml --train … --output …
+#
+# Paths (--model, --train, --dev, --output) are given on the command line. Any setting below
+# can also be overridden there, e.g. --epochs 2 (dashes instead of underscores).
+# The defaults are those used to train the released model.
+
+# --- data
+dev_ratio: 0.15            # share of --train held out as dev when --dev is not given
+seed: 42                   # train/dev split, LoRA initialisation, shuffling
+device: null               # null = GPU if available; or cuda / cpu (CPU is far too slow for 8B)
+
+# --- LoRA
+lora:
+  r: 16
+  alpha: 16
+  dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+# --- training
+epochs: 3                  # an adapter is saved after each epoch; the best one on dev is kept
+batch_size: 2              # chunks per step and per GPU; lower it to 1 if out of memory
+gradient_accumulation: 4   # effective batch = batch_size x gradient_accumulation
+lr: 2.0e-4                 # learning rate (cosine schedule)
+warmup_ratio: 0.1
+gradient_checkpointing: true   # saves GPU memory, about 30 % slower
+
+# --- dev evaluation (generation, to choose the best epoch)
+eval_batch_size: 8         # chunks generated together; lower it if out of memory

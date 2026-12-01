@@ -1,0 +1,18 @@
+# models, data and outputs never go into git (patient data must stay on your servers)
+models/
+data/
+outputs/
+*.jsonl
+!examples/*.jsonl
+*.json.gz
+
+# python / uv
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

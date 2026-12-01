@@ -1,0 +1,161 @@
+{
+ "%TYPES": {
+  "webanno.custom.EntiteAnonymisation": {
+   "%NAME": "webanno.custom.EntiteAnonymisation",
+   "%SUPER_TYPE": "uima.tcas.Annotation",
+   "Categorie": {
+    "%NAME": "Categorie",
+    "%RANGE": "uima.cas.String"
+   },
+   "RolePER": {
+    "%NAME": "RolePER",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleLOC": {
+    "%NAME": "RoleLOC",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleNUM": {
+    "%NAME": "RoleNUM",
+    "%RANGE": "uima.cas.String"
+   },
+   "CodeType": {
+    "%NAME": "CodeType",
+    "%RANGE": "uima.cas.String"
+   }
+  }
+ },
+ "%FEATURE_STRUCTURES": [
+  {
+   "%ID": 1,
+   "%TYPE": "uima.cas.Sofa",
+   "sofaNum": 1,
+   "sofaID": "_InitialView",
+   "mimeType": "text",
+   "sofaString": "Compte rendu de consultation du 21/11/2024\n\nMonsieur Karim BENALI, né le 05/07/1989, consulte pour des céphalées.\nIl travaille comme chauffeur routier et vit en couple à Lyon.\nPas d'antécédent notable. Examen neurologique normal.\n\nConduite à tenir : IRM cérébrale. Résultats à transmettre au Dr Julie FAURE, médecin traitant.\nInformations patients : www.hopital-valclair.fr/neurologie\n\nDr Paul GIRARD, neurologue\n"
+  },
+  {
+   "%ID": 2,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 32,
+   "end": 42,
+   "Categorie": "IDENTIFYING_DATE"
+  },
+  {
+   "%ID": 3,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 53,
+   "end": 58,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 4,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 59,
+   "end": 65,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 5,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 73,
+   "end": 83,
+   "Categorie": "PATIENT_BIRTHDATE"
+  },
+  {
+   "%ID": 6,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 133,
+   "end": 150,
+   "Categorie": "PATIENT_SOCIAL_IDENTITY"
+  },
+  {
+   "%ID": 7,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 158,
+   "end": 167,
+   "Categorie": "FAMILY_STATUS"
+  },
+  {
+   "%ID": 8,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 170,
+   "end": 174,
+   "Categorie": "CITY",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 9,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 295,
+   "end": 300,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 10,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 301,
+   "end": 306,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 11,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 350,
+   "end": 384,
+   "Categorie": "URL"
+  },
+  {
+   "%ID": 12,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 389,
+   "end": 393,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 13,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 394,
+   "end": 400,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  }
+ ],
+ "%VIEWS": {
+  "_InitialView": {
+   "%SOFA": 1,
+   "%MEMBERS": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ }
+}

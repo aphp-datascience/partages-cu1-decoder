@@ -1,0 +1,259 @@
+{
+ "%TYPES": {
+  "webanno.custom.EntiteAnonymisation": {
+   "%NAME": "webanno.custom.EntiteAnonymisation",
+   "%SUPER_TYPE": "uima.tcas.Annotation",
+   "Categorie": {
+    "%NAME": "Categorie",
+    "%RANGE": "uima.cas.String"
+   },
+   "RolePER": {
+    "%NAME": "RolePER",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleLOC": {
+    "%NAME": "RoleLOC",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleNUM": {
+    "%NAME": "RoleNUM",
+    "%RANGE": "uima.cas.String"
+   },
+   "CodeType": {
+    "%NAME": "CodeType",
+    "%RANGE": "uima.cas.String"
+   }
+  }
+ },
+ "%FEATURE_STRUCTURES": [
+  {
+   "%ID": 1,
+   "%TYPE": "uima.cas.Sofa",
+   "sofaNum": 1,
+   "sofaID": "_InitialView",
+   "mimeType": "text",
+   "sofaString": "CENTRE HOSPITALIER DE VALCLAIR - Service de Cardiologie\n12 rue des Tilleuls, 45870 Valclair - Secrétariat : 02 38 11 22 33\nChef de service : Dr Hélène MARCHAND\n\nCompte rendu d'hospitalisation\n\nMadame Odile PERRAULT, née le 14/03/1951, a été hospitalisée du 02/05/2024 au 09/05/2024 pour une décompensation cardiaque.\nIPP : 8001234567\n\nMode de vie : veuve, vit seule à Saint-Aubin-sur-Loire. Ancienne institutrice. Sa fille, Mme Claire PERRAULT, est joignable au 06 12 34 56 78.\n\nConclusion : retour à domicile. Consultation de contrôle le 15/06/2024 avec le Dr MARCHAND.\n\nDr Hélène MARCHAND\n"
+  },
+  {
+   "%ID": 2,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 56,
+   "end": 75,
+   "Categorie": "ADDRESS",
+   "RoleLOC": "Hospital"
+  },
+  {
+   "%ID": 3,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 77,
+   "end": 82,
+   "Categorie": "ZIPCODE",
+   "RoleLOC": "Hospital"
+  },
+  {
+   "%ID": 4,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 83,
+   "end": 91,
+   "Categorie": "CITY",
+   "RoleLOC": "Hospital"
+  },
+  {
+   "%ID": 5,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 108,
+   "end": 122,
+   "Categorie": "PHONE_NUMBER",
+   "RoleNUM": "Hospital"
+  },
+  {
+   "%ID": 6,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 144,
+   "end": 150,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 7,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 151,
+   "end": 159,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 8,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 200,
+   "end": 205,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 9,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 206,
+   "end": 214,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 10,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 223,
+   "end": 233,
+   "Categorie": "PATIENT_BIRTHDATE"
+  },
+  {
+   "%ID": 11,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 257,
+   "end": 267,
+   "Categorie": "IDENTIFYING_DATE"
+  },
+  {
+   "%ID": 12,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 271,
+   "end": 281,
+   "Categorie": "IDENTIFYING_DATE"
+  },
+  {
+   "%ID": 13,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 323,
+   "end": 333,
+   "Categorie": "IDENTIFYING_CODE"
+  },
+  {
+   "%ID": 14,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 349,
+   "end": 354,
+   "Categorie": "FAMILY_STATUS"
+  },
+  {
+   "%ID": 15,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 368,
+   "end": 389,
+   "Categorie": "CITY",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 16,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 400,
+   "end": 412,
+   "Categorie": "PATIENT_SOCIAL_IDENTITY"
+  },
+  {
+   "%ID": 17,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 428,
+   "end": 434,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Other"
+  },
+  {
+   "%ID": 18,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 435,
+   "end": 443,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Other"
+  },
+  {
+   "%ID": 19,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 462,
+   "end": 476,
+   "Categorie": "PHONE_NUMBER",
+   "RoleNUM": "Other"
+  },
+  {
+   "%ID": 20,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 539,
+   "end": 549,
+   "Categorie": "IDENTIFYING_DATE"
+  },
+  {
+   "%ID": 21,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 561,
+   "end": 569,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 22,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 575,
+   "end": 581,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 23,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 582,
+   "end": 590,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  }
+ ],
+ "%VIEWS": {
+  "_InitialView": {
+   "%SOFA": 1,
+   "%MEMBERS": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  }
+ }
+}

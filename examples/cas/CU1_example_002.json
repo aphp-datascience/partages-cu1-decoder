@@ -1,0 +1,202 @@
+{
+ "%TYPES": {
+  "webanno.custom.EntiteAnonymisation": {
+   "%NAME": "webanno.custom.EntiteAnonymisation",
+   "%SUPER_TYPE": "uima.tcas.Annotation",
+   "Categorie": {
+    "%NAME": "Categorie",
+    "%RANGE": "uima.cas.String"
+   },
+   "RolePER": {
+    "%NAME": "RolePER",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleLOC": {
+    "%NAME": "RoleLOC",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleNUM": {
+    "%NAME": "RoleNUM",
+    "%RANGE": "uima.cas.String"
+   },
+   "CodeType": {
+    "%NAME": "CodeType",
+    "%RANGE": "uima.cas.String"
+   }
+  }
+ },
+ "%FEATURE_STRUCTURES": [
+  {
+   "%ID": 1,
+   "%TYPE": "uima.cas.Sofa",
+   "sofaNum": 1,
+   "sofaID": "_InitialView",
+   "mimeType": "text",
+   "sofaString": "Clinique du Parc - Unité de soins palliatifs\nTél. standard : 01 45 67 89 00 - Fax : 01 45 67 89 01\n\nLettre de liaison\n\nPatient : M. Bernard LEROUX, 78 ans, de nationalité belge.\nAdresse : 7 allée des Peupliers, 77190 Dammarie-les-Lys.\nMarié, deux enfants. Retraité de la SNCF.\n\nSuivi par l'infirmière de coordination, Mme Sophie NOEL (sophie.noel@hopital-fictif.test).\nPrise en charge conformément à la loi du 2 février 2016.\n\nDr Antoine BRUNET\n"
+  },
+  {
+   "%ID": 2,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 61,
+   "end": 75,
+   "Categorie": "PHONE_NUMBER",
+   "RoleNUM": "Hospital"
+  },
+  {
+   "%ID": 3,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 84,
+   "end": 98,
+   "Categorie": "PHONE_NUMBER",
+   "RoleNUM": "Hospital"
+  },
+  {
+   "%ID": 4,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 132,
+   "end": 139,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 5,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 140,
+   "end": 146,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 6,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 171,
+   "end": 176,
+   "Categorie": "PATIENT_NATIONALITY"
+  },
+  {
+   "%ID": 7,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 188,
+   "end": 209,
+   "Categorie": "ADDRESS",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 8,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 211,
+   "end": 216,
+   "Categorie": "ZIPCODE",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 9,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 217,
+   "end": 233,
+   "Categorie": "CITY",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 10,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 235,
+   "end": 240,
+   "Categorie": "FAMILY_STATUS"
+  },
+  {
+   "%ID": 11,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 256,
+   "end": 275,
+   "Categorie": "PATIENT_SOCIAL_IDENTITY"
+  },
+  {
+   "%ID": 12,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 322,
+   "end": 328,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 13,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 329,
+   "end": 333,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 14,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 335,
+   "end": 366,
+   "Categorie": "EMAIL_ADDRESS",
+   "RoleNUM": "Carer"
+  },
+  {
+   "%ID": 15,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 410,
+   "end": 424,
+   "Categorie": "UNIDENTIFYING_DATE"
+  },
+  {
+   "%ID": 16,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 430,
+   "end": 437,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 17,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 438,
+   "end": 444,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  }
+ ],
+ "%VIEWS": {
+  "_InitialView": {
+   "%SOFA": 1,
+   "%MEMBERS": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  }
+ }
+}

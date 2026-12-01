@@ -1,0 +1,201 @@
+{
+ "%TYPES": {
+  "webanno.custom.EntiteAnonymisation": {
+   "%NAME": "webanno.custom.EntiteAnonymisation",
+   "%SUPER_TYPE": "uima.tcas.Annotation",
+   "Categorie": {
+    "%NAME": "Categorie",
+    "%RANGE": "uima.cas.String"
+   },
+   "RolePER": {
+    "%NAME": "RolePER",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleLOC": {
+    "%NAME": "RoleLOC",
+    "%RANGE": "uima.cas.String"
+   },
+   "RoleNUM": {
+    "%NAME": "RoleNUM",
+    "%RANGE": "uima.cas.String"
+   },
+   "CodeType": {
+    "%NAME": "CodeType",
+    "%RANGE": "uima.cas.String"
+   }
+  }
+ },
+ "%FEATURE_STRUCTURES": [
+  {
+   "%ID": 1,
+   "%TYPE": "uima.cas.Sofa",
+   "sofaNum": 1,
+   "sofaID": "_InitialView",
+   "mimeType": "text",
+   "sofaString": "HAD Val de Seine - Hospitalisation à domicile\nPermanence infirmière : 01 30 40 50 60\n\nCompte rendu de sortie d'HAD\n\nMme Lucie TESSIER, née le 30/09/1962, prise en charge du 03/01/2025 au 28/02/2025 à son domicile, 18 rue Pasteur, 78000 Versailles, France.\nDivorcée, sans enfant. Comptable.\nPersonne de confiance : son frère, M. Marc TESSIER.\n\nMédecin coordonnateur : Dr Nadia ROUSSEL\n"
+  },
+  {
+   "%ID": 2,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 70,
+   "end": 84,
+   "Categorie": "PHONE_NUMBER",
+   "RoleNUM": "Hospital"
+  },
+  {
+   "%ID": 3,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 120,
+   "end": 125,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 4,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 126,
+   "end": 133,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Patient"
+  },
+  {
+   "%ID": 5,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 142,
+   "end": 152,
+   "Categorie": "PATIENT_BIRTHDATE"
+  },
+  {
+   "%ID": 6,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 173,
+   "end": 183,
+   "Categorie": "IDENTIFYING_DATE"
+  },
+  {
+   "%ID": 7,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 187,
+   "end": 197,
+   "Categorie": "IDENTIFYING_DATE"
+  },
+  {
+   "%ID": 8,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 214,
+   "end": 228,
+   "Categorie": "ADDRESS",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 9,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 230,
+   "end": 235,
+   "Categorie": "ZIPCODE",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 10,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 236,
+   "end": 246,
+   "Categorie": "CITY",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 11,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 248,
+   "end": 254,
+   "Categorie": "COUNTRY",
+   "RoleLOC": "Patient"
+  },
+  {
+   "%ID": 12,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 256,
+   "end": 264,
+   "Categorie": "FAMILY_STATUS"
+  },
+  {
+   "%ID": 13,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 279,
+   "end": 288,
+   "Categorie": "PATIENT_SOCIAL_IDENTITY"
+  },
+  {
+   "%ID": 14,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 328,
+   "end": 332,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Other"
+  },
+  {
+   "%ID": 15,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 333,
+   "end": 340,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Other"
+  },
+  {
+   "%ID": 16,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 370,
+   "end": 375,
+   "Categorie": "FIRST_NAME",
+   "RolePER": "Carer"
+  },
+  {
+   "%ID": 17,
+   "%TYPE": "webanno.custom.EntiteAnonymisation",
+   "@sofa": 1,
+   "begin": 376,
+   "end": 383,
+   "Categorie": "LAST_NAME",
+   "RolePER": "Carer"
+  }
+ ],
+ "%VIEWS": {
+  "_InitialView": {
+   "%SOFA": 1,
+   "%MEMBERS": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  }
+ }
+}

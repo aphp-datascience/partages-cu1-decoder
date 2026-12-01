@@ -1,0 +1,66 @@
+[project]
+name = "partages-cu1-decoder"
+version = "1.0.0"
+description = "PARTAGES CU1: LLM decoder (Qwen3-8B, XML tagging with roles) for the pseudonymization of French clinical reports. Prediction, evaluation and fine-tuning scripts."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.12,<3.13"
+# Same versions as the CU1 competition image (transformers 5.12, peft 0.21, accelerate 1.13,
+# torch 2.10).
+dependencies = [
+    "transformers==5.12.0",
+    "peft==0.21.2",
+    "accelerate==1.13.0",
+    "safetensors",
+    "huggingface-hub",
+    "pyyaml",
+]
+
+# torch comes from the PyTorch index matching your hardware: pick exactly ONE extra.
+#
+#   uv sync --extra cu128    # CUDA 12.8 (the CU1 competition image)
+#   uv sync --extra cu126    # CUDA 12.6
+#   uv sync --extra cpu      # no GPU (tests only: an 8B model needs a GPU)
+#
+# A GPU wheel runs on any driver >= its CUDA version: pick the highest cuXXX <= the
+# "CUDA Version" shown by `nvidia-smi`. A bare `uv sync` installs NO torch.
+[project.optional-dependencies]
+cpu = ["torch==2.10.0"]
+cu126 = ["torch==2.10.0"]
+cu128 = ["torch==2.10.0"]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", extra = "cpu" },
+    { index = "pytorch-cu126", extra = "cu126" },
+    { index = "pytorch-cu128", extra = "cu128" },
+]
+
+[tool.uv]
+package = false
+conflicts = [
+    [{ extra = "cpu" }, { extra = "cu126" }, { extra = "cu128" }],
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B"]
+ignore = ["B905"]
